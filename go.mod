@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/creachadair/ffs v0.18.6
-	github.com/hanwen/go-fuse/v2 v2.12.1
+	github.com/hanwen/go-fuse/v3 v3.0.0-rc1
 )
 
 require (

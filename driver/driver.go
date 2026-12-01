@@ -15,8 +15,8 @@ import (
 
 	"github.com/creachadair/ffs/filetree"
 	"github.com/creachadair/ffuse"
-	"github.com/hanwen/go-fuse/v2/fs"
-	"github.com/hanwen/go-fuse/v2/fuse"
+	"github.com/hanwen/go-fuse/v3/fs"
+	"github.com/hanwen/go-fuse/v3/fuse"
 )
 
 // Service manages the mounting, unmounting, and service of requests for a FUSE
